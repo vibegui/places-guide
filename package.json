@@ -1,0 +1,11 @@
+{
+  "name": "places-guide",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun generate.ts guide.json --og",
+    "example": "bun generate.ts example/guide.json --og",
+    "preview": "bunx serve dist -l 4321",
+    "deploy": "bunx wrangler pages deploy dist"
+  }
+}
