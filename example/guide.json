@@ -1,0 +1,161 @@
+{
+  "_note": "EXAMPLE DATA. Porto Claro and every place in it are made up. Photos are generated placeholders. Replace all of it with your own.",
+  "title": "The places in Porto Claro I'd take you.",
+  "title_pt": "Os lugares de Porto Claro onde eu te levaria.",
+  "lede": "An example guide. Fictional city, fictional places.",
+  "lede_pt": "Um guia de exemplo. Cidade inventada, lugares inventados.",
+  "languages": ["en", "pt"],
+  "url": "https://example.pages.dev",
+  "top": {
+    "title": "If you only have a weekend",
+    "title_pt": "Se você só tiver um fim de semana",
+    "picks": [
+      {
+        "place": "casa-do-forno",
+        "label": "Pizza",
+        "comment": "Best pizza in town. Sit at the counter.",
+        "comment_pt": "Melhor pizza da cidade. Senta no balcão."
+      },
+      {
+        "place": "mare-alta",
+        "label": "Seafood",
+        "label_pt": "Frutos do mar",
+        "comment": "Order whatever came in that morning.",
+        "comment_pt": "Pede o que chegou de manhã."
+      },
+      {
+        "place": "torra",
+        "label": "Coffee",
+        "label_pt": "Café",
+        "comment": "The only espresso I'd cross the city for.",
+        "comment_pt": "O único espresso que me faz atravessar a cidade."
+      },
+      {
+        "place": "bar-do-farol",
+        "label": "Sunset",
+        "label_pt": "Pôr do sol",
+        "comment": "Go at five, stay until the lights come on.",
+        "comment_pt": "Chega às cinco, fica até acender a luz."
+      }
+    ]
+  },
+  "groups": [
+    {
+      "id": "dinner",
+      "title": "Dinner",
+      "title_pt": "Jantar",
+      "intro": "Where I go when someone visits.",
+      "intro_pt": "Onde eu vou quando alguém vem me visitar."
+    },
+    {
+      "id": "bars",
+      "title": "Drinks",
+      "title_pt": "Bebida",
+      "intro": "From cheap beer to a proper cocktail.",
+      "intro_pt": "Da cerveja barata ao drink caprichado.",
+      "color": "#c99a3c"
+    },
+    {
+      "id": "coffee",
+      "title": "Coffee and breakfast",
+      "title_pt": "Café e café da manhã",
+      "layout": "cards",
+      "color": "#9a6b4f"
+    }
+  ],
+  "places": [
+    {
+      "id": "casa-do-forno",
+      "name": "Casa do Forno",
+      "group": "dinner",
+      "kind": "Pizza",
+      "neighborhoods": ["Centro"],
+      "line": "Wood oven, thin crust, the owner at the door.",
+      "line_pt": "Forno a lenha, massa fina, o dono na porta.",
+      "links": [{ "label": "map", "url": "https://example.com/map/casa-do-forno" }],
+      "photos": ["photos/placeholder-1.svg", "photos/placeholder-7.svg", "photos/placeholder-3.svg"]
+    },
+    {
+      "id": "mare-alta",
+      "name": "Maré Alta",
+      "group": "dinner",
+      "kind": "Seafood",
+      "kind_pt": "Frutos do mar",
+      "neighborhoods": ["Praia Velha"],
+      "line": "Grilled fish, plastic chairs, sand under the table.",
+      "line_pt": "Peixe na brasa, cadeira de plástico, areia embaixo da mesa.",
+      "links": [{ "label": "map", "url": "https://example.com/map/mare-alta" }],
+      "photos": ["photos/placeholder-2.svg", "photos/placeholder-8.svg"]
+    },
+    {
+      "id": "nonna-lu",
+      "name": "Nonna Lu",
+      "group": "dinner",
+      "kind": "Italian",
+      "kind_pt": "Italiano",
+      "neighborhoods": ["Alto da Serra"],
+      "line": "Fresh pasta. Book ahead on weekends.",
+      "line_pt": "Massa fresca. Reserva no fim de semana.",
+      "links": [{ "label": "map", "url": "https://example.com/map/nonna-lu" }]
+    },
+    {
+      "id": "bar-do-farol",
+      "name": "Bar do Farol",
+      "group": "bars",
+      "kind": "Bar",
+      "neighborhoods": ["Praia Velha"],
+      "line": "Cold beer facing west.",
+      "line_pt": "Cerveja gelada virada pro oeste.",
+      "links": [{ "label": "map", "url": "https://example.com/map/bar-do-farol" }],
+      "photos": ["photos/placeholder-3.svg", "photos/placeholder-5.svg"]
+    },
+    {
+      "id": "estufa",
+      "name": "Estufa",
+      "group": "bars",
+      "kind": "Cocktails",
+      "kind_pt": "Coquetel",
+      "neighborhoods": ["Centro"],
+      "line": "Small room, short menu, great gin.",
+      "line_pt": "Sala pequena, carta curta, gin ótimo.",
+      "links": [{ "label": "map", "url": "https://example.com/map/estufa" }]
+    },
+    {
+      "id": "torra",
+      "name": "Torra",
+      "group": "coffee",
+      "kind": "Coffee",
+      "kind_pt": "Café",
+      "neighborhoods": ["Centro"],
+      "line": "They roast in the back.",
+      "line_pt": "Torram nos fundos.",
+      "links": [{ "label": "map", "url": "https://example.com/map/torra" }],
+      "photos": ["photos/placeholder-6.svg", "photos/placeholder-4.svg"]
+    },
+    {
+      "id": "padaria-sol",
+      "name": "Padaria Sol",
+      "group": "coffee",
+      "kind": "Bakery",
+      "kind_pt": "Padaria",
+      "neighborhoods": ["Alto da Serra"],
+      "line": "Bread out of the oven at seven.",
+      "line_pt": "Pão saindo do forno às sete.",
+      "links": [{ "label": "map", "url": "https://example.com/map/padaria-sol" }],
+      "photos": ["photos/placeholder-4.svg"]
+    },
+    {
+      "id": "varanda",
+      "name": "Varanda",
+      "group": "coffee",
+      "kind": "Breakfast",
+      "kind_pt": "Café da manhã",
+      "neighborhoods": ["Praia Velha"],
+      "line": "Long breakfast with a view of the bay.",
+      "line_pt": "Café da manhã longo com vista pra baía.",
+      "links": [{ "label": "map", "url": "https://example.com/map/varanda" }]
+    }
+  ],
+  "footer": "Example data: Porto Claro and its places are made up. Photos are placeholders.",
+  "footer_pt": "Dados de exemplo: Porto Claro e seus lugares são inventados. Fotos são placeholders."
+}
